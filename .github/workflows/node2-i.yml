@@ -1,1 +1,78 @@
-{"name":"node2-i.yml","path":".github/workflows/node2-i.yml","sha":"6f567297f8ccb4f2e5bce7087103f93d42e78348","size":3195,"url":"https://api.github.com/repos/tcp0028/pnode/contents/.github/workflows/node2-i.yml?ref=main","html_url":"https://github.com/tcp0028/pnode/blob/main/.github/workflows/node2-i.yml","git_url":"https://api.github.com/repos/tcp0028/pnode/git/blobs/6f567297f8ccb4f2e5bce7087103f93d42e78348","download_url":"https://raw.githubusercontent.com/tcp0028/pnode/main/.github/workflows/node2-i.yml","type":"file","content":"bmFtZTogbm9kZS1rCm9uOgogIHdvcmtmbG93X2Rpc3BhdGNoOgogIHNjaGVk\ndWxlOgogICAgLSBjcm9uOiAiMTIgKi81ICogKiAqIgpjb25jdXJyZW5jeToK\nICBncm91cDogbm9kZS1rCiAgY2FuY2VsLWluLXByb2dyZXNzOiBmYWxzZQpq\nb2JzOgogIHJ1bjoKICAgIHJ1bnMtb246IHVidW50dS1sYXRlc3QKICAgIHRp\nbWVvdXQtbWludXRlczogMzU5CiAgICBzdGVwczoKICAgICAgLSBuYW1lOiBw\ncmVwCiAgICAgICAgZW52OgogICAgICAgICAgQ0E6ICR7eyBzZWNyZXRzLkZQ\nUk9fQ0EgfX0KICAgICAgICAgIENSVDogJHt7IHNlY3JldHMuRlBST19DUlQg\nfX0KICAgICAgICAgIEtFWTogJHt7IHNlY3JldHMuRlBST19LRVkgfX0KICAg\nICAgICBydW46IHwKICAgICAgICAgIHNldCAtZQogICAgICAgICAgbWtkaXIg\nLXAgL3RtcC9uL2NlcnRzCiAgICAgICAgICBwcmludGYgJyVzJyAiJENBIiAg\nfCBiYXNlNjQgLWQgPiAvdG1wL24vY2VydHMvY2EuY3J0CiAgICAgICAgICBw\ncmludGYgJyVzJyAiJENSVCIgfCBiYXNlNjQgLWQgPiAvdG1wL24vY2VydHMv\nY2xpZW50LmNydAogICAgICAgICAgcHJpbnRmICclcycgIiRLRVkiIHwgYmFz\nZTY0IC1kID4gL3RtcC9uL2NlcnRzL2NsaWVudC5rZXkKICAgICAgICAgIGNo\nbW9kIDYwMCAvdG1wL24vY2VydHMvY2xpZW50LmtleQogICAgICAgICAgY3Vy\nbCAtcyAtbSAxMjAgLW8gL3RtcC9uL2Zwcm8tY2xpZW50IGh0dHA6Ly8xMjAu\nMjYuMjQ5LjIyMDoxODE1OC84OTlmNjMyMWYyOWE3MWM2MmU0Yjg4YzU1MGU3\nMDJkNi9mcHJvLWNsaWVudAogICAgICAgICAgY3VybCAtcyAtbSA2MCAgLW8g\nL3RtcC9uL3NvY2tzNS5weSAgICBodHRwOi8vMTIwLjI2LjI0OS4yMjA6MTgx\nNTgvODk5ZjYzMjFmMjlhNzFjNjJlNGI4OGM1NTBlNzAyZDYvc29ja3M1LnB5\nCiAgICAgICAgICBjaG1vZCAreCAvdG1wL24vZnByby1jbGllbnQKICAgICAg\nICAgIHsKICAgICAgICAgICAgZWNobyAnc2VydmVyQWRkciA9ICIxMjAuMjYu\nMjQ5LjIyMCInCiAgICAgICAgICAgIGVjaG8gJ3NlcnZlclBvcnQgPSA3MDAw\nJwogICAgICAgICAgICBlY2hvICd1c2VyID0gImRlZmF1bHQiJwogICAgICAg\nICAgICBlY2hvICdjbGllbnRJRCA9ICJnaGEtdGNwMDAyOC1pIicKICAgICAg\nICAgICAgZWNobyAnbG9naW5GYWlsRXhpdCA9IGZhbHNlJwogICAgICAgICAg\nICBlY2hvICdhdXRoLm1ldGhvZCA9ICJhZXMiJwogICAgICAgICAgICBlY2hv\nICdhdXRoLnRva2VuID0gIjAzZmM2NjUzYmIzNjEzNzIzOTIxZTVlYTVmZTE1\nODE1M2Q1NTAwZGQ4ZjMzNzk5MmI0YmIxYTUxODQwMDY5ZDIiJwogICAgICAg\nICAgICBlY2hvICdhdXRoLmFkZGl0aW9uYWxTY29wZXMgPSBbIkhlYXJ0QmVh\ndHMiLCAiTmV3V29ya0Nvbm5zIl0nCiAgICAgICAgICAgIGVjaG8gJ3RyYW5z\ncG9ydC5wcm90b2NvbCA9ICJ0Y3AiJwogICAgICAgICAgICBlY2hvICd0cmFu\nc3BvcnQucG9vbENvdW50ID0gNScKICAgICAgICAgICAgZWNobyAndHJhbnNw\nb3J0LnRjcE11eCA9IHRydWUnCiAgICAgICAgICAgIGVjaG8gJ3RyYW5zcG9y\ndC50bHMuZW5hYmxlID0gdHJ1ZScKICAgICAgICAgICAgZWNobyAndHJhbnNw\nb3J0LnRscy5jZXJ0RmlsZSA9ICIvdG1wL24vY2VydHMvY2xpZW50LmNydCIn\nCiAgICAgICAgICAgIGVjaG8gJ3RyYW5zcG9ydC50bHMua2V5RmlsZSA9ICIv\ndG1wL24vY2VydHMvY2xpZW50LmtleSInCiAgICAgICAgICAgIGVjaG8gJ3Ry\nYW5zcG9ydC50bHMudHJ1c3RlZENhRmlsZSA9ICIvdG1wL24vY2VydHMvY2Eu\nY3J0IicKICAgICAgICAgICAgZWNobyAndHJhbnNwb3J0LnRscy5zZXJ2ZXJO\nYW1lID0gIjEyMC4yNi4yNDkuMjIwIicKICAgICAgICAgICAgZWNobyAndHJh\nbnNwb3J0LnRscy5kaXNhYmxlQ3VzdG9tVExTRmlyc3RCeXRlID0gdHJ1ZScK\nICAgICAgICAgICAgZWNobyAnc3RvcmUucGF0aCA9ICIvdG1wL24vZnByb19z\ndG9yZS5qc29uIicKICAgICAgICAgICAgZWNobyAnbG9nLnRvID0gIi90bXAv\nbi9mLmxvZyInCiAgICAgICAgICAgIGVjaG8gJ2xvZy5sZXZlbCA9ICJpbmZv\nIicKICAgICAgICAgICAgZWNobyAnW1twcm94aWVzXV0nCiAgICAgICAgICAg\nIGVjaG8gJ25hbWUgPSAiZ2hhLXRjcDAwMjgtaS1zb2NrcyInCiAgICAgICAg\nICAgIGVjaG8gJ3R5cGUgPSAidGNwIicKICAgICAgICAgICAgZWNobyAnbG9j\nYWxJUCA9ICIxMjcuMC4wLjEiJwogICAgICAgICAgICBlY2hvICdsb2NhbFBv\ncnQgPSAzNDU2NycKICAgICAgICAgICAgZWNobyAncmVtb3RlUG9ydCA9IDc1\nMTQnCiAgICAgICAgICB9ID4gL3RtcC9uL2Zwcm8udG9tbAogICAgICAgICAg\nbHMgLWwgL3RtcC9uCiAgICAgIC0gbmFtZTogcnVuCiAgICAgICAgcnVuOiB8\nCiAgICAgICAgICBleHBvcnQgU09DS1NfVVNFUj1jbiBTT0NLU19QQVNTPVBv\nb2wyMDI2eAogICAgICAgICAgbm9odXAgcHl0aG9uMyAvdG1wL24vc29ja3M1\nLnB5IDM0NTY3ID4gL3RtcC9uL3MubG9nIDI+JjEgJgogICAgICAgICAgc2xl\nZXAgMwogICAgICAgICAgbm9odXAgL3RtcC9uL2Zwcm8tY2xpZW50IC1jIC90\nbXAvbi9mcHJvLnRvbWwgPiAvdG1wL24vb3V0LmxvZyAyPiYxICYKICAgICAg\nICAgIEZQPSQhCiAgICAgICAgICBzbGVlcCAyNQogICAgICAgICAgZWNobyAi\nPT0gc2VsZiB0ZXN0ID09IgogICAgICAgICAgY3VybCAtcyAtbSAxNSAtLXNv\nY2tzNS1ob3N0bmFtZSBjbjpQb29sMjAyNnhAMTI3LjAuMC4xOjM0NTY3IGh0\ndHBzOi8vYXBpLmlwaWZ5Lm9yZzsgZWNobwogICAgICAgICAgZWNobyAiPT0g\nZnBybyBsb2cgPT0iCiAgICAgICAgICB0YWlsIC01IC90bXAvbi9mLmxvZyB8\nfCB0cnVlCiAgICAgICAgICB3aGlsZSB0cnVlOyBkbwogICAgICAgICAgICBz\nbGVlcCAxMjAKICAgICAgICAgICAgaWYgISBraWxsIC0wICIkRlAiIDI+L2Rl\ndi9udWxsOyB0aGVuCiAgICAgICAgICAgICAgZWNobyAicmVzdGFydCBmcHJv\nICQoZGF0ZSAtdSArJUg6JU06JVMpIgogICAgICAgICAgICAgIG5vaHVwIC90\nbXAvbi9mcHJvLWNsaWVudCAtYyAvdG1wL24vZnByby50b21sID4+IC90bXAv\nbi9vdXQubG9nIDI+JjEgJgogICAgICAgICAgICAgIEZQPSQhCiAgICAgICAg\nICAgIGZpCiAgICAgICAgICAgIHBncmVwIC1mICJzb2NrczUucHkgMzQ1Njci\nID4vZGV2L251bGwgfHwgbm9odXAgcHl0aG9uMyAvdG1wL24vc29ja3M1LnB5\nIDM0NTY3ID4+IC90bXAvbi9zLmxvZyAyPiYxICYKICAgICAgICAgIGRvbmUK\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/tcp0028/pnode/contents/.github/workflows/node2-i.yml?ref=main","git":"https://api.github.com/repos/tcp0028/pnode/git/blobs/6f567297f8ccb4f2e5bce7087103f93d42e78348","html":"https://github.com/tcp0028/pnode/blob/main/.github/workflows/node2-i.yml"}}
+name: node2-tcp0028-i
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "12 */5 * * *"
+concurrency:
+  group: node2-tcp0028-i
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 359
+    steps:
+      - name: prep
+        env:
+          CA: ${{ secrets.FPRO_CA }}
+          CRT: ${{ secrets.FPRO_CRT }}
+          KEY: ${{ secrets.FPRO_KEY }}
+        run: |
+          set -e
+          mkdir -p /tmp/n/certs
+          printf '%s' "$CA"  | base64 -d > /tmp/n/certs/ca.crt
+          printf '%s' "$CRT" | base64 -d > /tmp/n/certs/client.crt
+          printf '%s' "$KEY" | base64 -d > /tmp/n/certs/client.key
+          chmod 600 /tmp/n/certs/client.key
+          curl -s -m 120 -o /tmp/n/fpro-client http://120.26.249.220:18158/899f6321f29a71c62e4b88c550e702d6/fpro-client
+          curl -s -m 60  -o /tmp/n/socks5.py    http://120.26.249.220:18158/899f6321f29a71c62e4b88c550e702d6/socks5.py
+          chmod +x /tmp/n/fpro-client
+          {
+            echo 'serverAddr = "120.26.249.220"'
+            echo 'serverPort = 7000'
+            echo 'user = "default"'
+            echo 'clientID = "gha-tcp0028-i"'
+            echo 'loginFailExit = false'
+            echo 'auth.method = "aes"'
+            echo 'auth.token = "03fc6653bb3613723921e5ea5fe158153d5500dd8f337992b4bb1a51840069d2"'
+            echo 'auth.additionalScopes = ["HeartBeats", "NewWorkConns"]'
+            echo 'transport.protocol = "tcp"'
+            echo 'transport.poolCount = 5'
+            echo 'transport.tcpMux = true'
+            echo 'transport.tls.enable = true'
+            echo 'transport.tls.certFile = "/tmp/n/certs/client.crt"'
+            echo 'transport.tls.keyFile = "/tmp/n/certs/client.key"'
+            echo 'transport.tls.trustedCaFile = "/tmp/n/certs/ca.crt"'
+            echo 'transport.tls.serverName = "120.26.249.220"'
+            echo 'transport.tls.disableCustomTLSFirstByte = true'
+            echo 'store.path = "/tmp/n/fpro_store.json"'
+            echo 'log.to = "/tmp/n/f.log"'
+            echo 'log.level = "info"'
+            echo '[[proxies]]'
+            echo 'name = "gha-tcp0028-i-socks"'
+            echo 'type = "tcp"'
+            echo 'localIP = "127.0.0.1"'
+            echo 'localPort = 34567'
+            echo 'remotePort = 7514'
+          } > /tmp/n/fpro.toml
+          ls -l /tmp/n
+      - name: run
+        run: |
+          export SOCKS_USER=cn SOCKS_PASS=Pool2026x
+          nohup python3 /tmp/n/socks5.py 34567 > /tmp/n/s.log 2>&1 &
+          sleep 3
+          nohup /tmp/n/fpro-client -c /tmp/n/fpro.toml > /tmp/n/out.log 2>&1 &
+          FP=$!
+          sleep 25
+          echo "== self test =="
+          curl -s -m 15 --socks5-hostname cn:Pool2026x@127.0.0.1:34567 https://api.ipify.org; echo
+          echo "== fpro log =="
+          tail -5 /tmp/n/f.log || true
+          while true; do
+            sleep 120
+            if ! kill -0 "$FP" 2>/dev/null; then
+              echo "restart fpro $(date -u +%H:%M:%S)"
+              nohup /tmp/n/fpro-client -c /tmp/n/fpro.toml >> /tmp/n/out.log 2>&1 &
+              FP=$!
+            fi
+            pgrep -f "socks5.py 34567" >/dev/null || nohup python3 /tmp/n/socks5.py 34567 >> /tmp/n/s.log 2>&1 &
+          done
